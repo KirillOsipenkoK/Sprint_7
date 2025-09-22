@@ -214,3 +214,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Игнорировать директорию .idea
+.idea/
+
+# Опционально: можно игнорировать отдельные файлы .idea
+# .idea/*
+# !.idea/encodings.xml  # если нужно сохранить какие-то файлы
